@@ -1,0 +1,2 @@
+# retails_sales_analysis_Basic_SQL_PracticeProject
+Basic Project based on Retails_sales_Analysis
