@@ -20,7 +20,7 @@ This project is ideal for beginners who want hands-on experience with **real-wor
 
 ---
 
-## 🗂️ Database & Table Setup
+## Database & Table Setup
 
 ### Create Database
 
@@ -49,7 +49,7 @@ CREATE TABLE retail_sales (
 
 ---
 
-## 🧹 Data Cleaning
+## Data Cleaning
 
 ### Check for NULL Values
 
@@ -117,7 +117,7 @@ FROM retail_sales;
 
 ---
 
-## 📊 Business Analysis Queries
+## Business Analysis Queries
 
 ### 1. Sales on a Specific Date (2022-11-05)
 
